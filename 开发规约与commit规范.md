@@ -10,8 +10,8 @@
 git checkout master
 ```
 
-- 确保你的本地代码是最新的 ```git fetch origin` 然后 ```git rebase origin/master``` （**注意** 目前我们不使用 fork，故而 origin 就是本代码仓库，将来或许会采用 fork 开发的方式，则需要 ```git fetch upstream```）
-- 检出一个新的分支，分支名应该与你准备开发的内容有关，如 ```git checkout -b update-readme-contributing``` （**注意** 因为不使用 fork，这个名字需要是独一无二的，因此请尽量准确描述你工作的内容，并且在分支被合并后及时删除分支）
+- 确保你的本地代码是最新的 ```git fetch origin` 然后 ```git rebase origin/master``` （ ** 注意 ** 目前我们不使用 fork，故而 origin 就是本代码仓库，将来或许会采用 fork 开发的方式，则需要 ```git fetch upstream```）
+- 检出一个新的分支，分支名应该与你准备开发的内容有关，如 ```git checkout -b update-readme-contributing``` （** 注意 ** 因为不使用 fork，这个名字需要是独一无二的，因此请尽量准确描述你工作的内容，并且在分支被合并后及时删除分支）
 - 在新的分支进行开发，并 `commit` 代码，`commit` 之前须 `git status` 确保不会提交不相关的文件
 
 ### **提交代码之前**
@@ -29,4 +29,4 @@ git checkout master
 ## 提交代码之后
 
 - 请找相关同学 review 代码
-- **绝对不能自己来点击代码合并！绝对不能自己来点击代码合并！绝对不能自己来点击代码合并！**
+- ** 绝对不能自己来点击代码合并！绝对不能自己来点击代码合并！绝对不能自己来点击代码合并！ **
